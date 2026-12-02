@@ -55,6 +55,10 @@ module.exports = {
         name: "Tizenegyedik óra",
         link: "/articles/lesson-11",
       },
+      {
+        name: "Tizenkettedik óra",
+        link: "/articles/lesson-12",
+      }
     ],
   },
   plugins: [
